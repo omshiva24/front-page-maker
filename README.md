@@ -2,7 +2,7 @@
 
 Make a neat **assignment, lab record, project or seminar report front page in one minute**, then print it or save it as a PDF.
 
-**Live app:** https://front-page-maker.vercel.app (link updated after deployment)
+**Live app:** https://front-page-maker-omshiva.vercel.app
 
 ![Front Page Maker](screenshot.png)
 
